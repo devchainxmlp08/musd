@@ -5,7 +5,6 @@ pragma solidity ^0.8.24;
 import "../../TroveManager.sol";
 
 contract TroveManagerV2 is TroveManager {
-
     uint256 public newField;
 
     function initializeV2() external reinitializer(2) {
